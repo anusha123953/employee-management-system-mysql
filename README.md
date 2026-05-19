@@ -19,5 +19,8 @@ An Employee Management System developed using Python and SQL to efficiently mana
 ## Project Demo Video
 🎥 Watch the project demo here: [Click Here]https://drive.google.com/file/d/1g_8rgklu4Nhx8k-X99CvvelkZXx5xinH/view
 
+#PROJECT INTERNSHIP REPORT:
+https://docs.google.com/document/d/17L2qkK31rrlOtsfXGnrAy5bZWtg9HMje/edit?usp=drivesdk&ouid=109618140820545452949&rtpof=true&sd=true
+
 ## Author
 Anusha Shetty
